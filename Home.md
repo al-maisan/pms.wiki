@@ -34,8 +34,6 @@
 
 ## Technology, engineering and R&D
 
-![Questions, questions >](https://pbs.twimg.com/media/DbOym_uUMAEeofY.jpg:large)
-
 ### Culture
 
  1. business & technology are equal partners
