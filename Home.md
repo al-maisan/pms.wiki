@@ -43,9 +43,6 @@
  1. don't fall for your own ([or anyone else's hype](https://cointelegraph.com/news/we-dont-need-blockchain-r3-consortium-after-59-million-research)). Do what needs done.
  1. If you don't know what you are doing, say it, then carry out cheap(!) experiments and learn that way.
  1. question business requirements (especially the expensive ones!) and feed back what is possible and/or reasonable
-
-![Questions, questions >](https://pbs.twimg.com/media/DbOym_uUMAEeofY.jpg:large)
-
  1. be incremental and iterative, always experiment!
  1. if you screw up something, fess up and clean up without delay
  1. lean toward high quality where possible and appropriate
