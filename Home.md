@@ -44,7 +44,7 @@
  1. If you don't know what you are doing, say it, then carry out cheap(!) experiments and learn that way.
  1. question business requirements (especially the expensive ones!) and feed back what is possible and/or reasonable
 
-![Questions, questions :twink:](https://pbs.twimg.com/media/DbOym_uUMAEeofY.jpg:large)
+![Questions, questions :twink:](https://pbs.twimg.com/media/DbOym_uUMAEeofY.jpg:large#center)
 
  1. be incremental and iterative, always experiment!
  1. if you screw up something, fess up and clean up without delay
