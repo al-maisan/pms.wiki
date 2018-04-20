@@ -17,7 +17,7 @@
 
 ### Culture
  1. Responsibility / authority
- 1. How do we make decisions? 
+ 1. How do we make decisions (hopefully not ["..by a vague sense of how loud the shouting is.."](https://twitter.com/maurelian_/status/985964352040783874) :-))?
  1. How do we resolve conflicts and disputes?
  1. On what basis do we determine what is important and set priorities?
 
