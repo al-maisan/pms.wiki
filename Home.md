@@ -43,7 +43,7 @@
  1. BIG money rides on top of our products / services - think security from the get-go (anti-patterns: Microsoft & FB)!
  1. lean toward an engineering approach (compromise between time, cost and features, no perfectionism)
  1. data driven, no bullshit; don't delay bad news.
- 1. don't fall for your own ([or anyone else's hype](https://cointelegraph.com/news/we-dont-need-blockchain-r3-consortium-after-59-million-research)). Do what needs done.
+ 1. don't fall for your own ([or anyone else's](https://cointelegraph.com/news/we-dont-need-blockchain-r3-consortium-after-59-million-research)) hype. Do what needs done.
  1. If you don't know what you are doing, say it, then carry out cheap(!) experiments and learn that way.
  1. question business requirements (especially the expensive ones!) and feed back what is possible and/or reasonable
  1. be incremental and iterative, always experiment!
