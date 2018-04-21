@@ -21,12 +21,6 @@
  1. How do we resolve conflicts and disputes?
  1. On what basis do we determine what is important and set priorities?
 
-## What has happened so far?
- 1. What decisions have been taken?
- 1. What promises have been made?
- 1. On what grounds?
- 1. Which of these impact the technical side of the business?
-
 ## Business
 
  1. corporate structure?
@@ -34,6 +28,12 @@
  1. phases and milestones? project management?
  1. capital requirements versus capital raised so far?
  1. budget and head count planning?
+
+## What has happened so far?
+ 1. What decisions have been taken?
+ 1. What promises have been made?
+ 1. On what grounds?
+ 1. Which of these impact the technical side of the business?
 
 ## Research and development
 
