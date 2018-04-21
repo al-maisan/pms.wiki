@@ -73,9 +73,9 @@
  1. internal artefact classification system (public / confidential / secret?); how are artefacts secured?
  1. Facilitate access on a "need to know basis"; how do we make sure the right people have appropriate access (authenticate, authorize, audit)?
  1. select the tools / providers for
-    1. email (protonmail?)
-    1. collaboration ([GSuite](https://gsuite.google.com/together/?user-benefits_activeEl=tab-connect)?, [wiki](https://www.atlassian.com/software/confluence), kanban board, scrum)
-    1. messaging (signal / wire.com?)
+    1. email ([protonmail](https://protonmail.com/support/knowledge-base/set-up-a-custom-domain/)?)
+    1. collaboration ([GSuite](https://gsuite.google.com/together/?user-benefits_activeEl=tab-connect)?, [wiki](https://www.atlassian.com/software/confluence), kanban board?)
+    1. messaging ([signal](https://signal.org/) / [wire.com](https://wire.com/en/)?)
  1. migrate away from windows(?), more generally: lock down business laptops / phones
 
 ### Technology selection
