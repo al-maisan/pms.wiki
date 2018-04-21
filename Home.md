@@ -29,10 +29,13 @@
 
 ## Business
 
+ 1. corporate structure?
+ 1. major goals and priorities? game plan? go to market?
+ 1. phases and milestones? project management?
+ 1. capital requirements versus capital raised so far?
  1. budget and head count planning?
- 1. what is the budget/head count for technology, engineering and R&D specifically?
 
-## Technology, engineering and R&D
+## Research and development
 
 ### Culture
 
@@ -49,8 +52,6 @@
 
 ### Strategy 
 
- 1. What are the major goals and priorities of the business?
- 1. What are the phases and milestones? What is the game plan?
  1. What kind of business do we aspire to become?
     1. high-tech? with critical / foundational technology developed in-house?
     1. integrator? where we assemble existing solutions and integrate / repackage them in a product / service offering
@@ -75,7 +76,7 @@
     1. email (protonmail?)
     1. collaboration ([GSuite](https://gsuite.google.com/together/?user-benefits_activeEl=tab-connect)?, [wiki](https://www.atlassian.com/software/confluence), kanban board, scrum)
     1. messaging (signal / wire.com?)
- 1. migrate away from windows, lock down business laptops / phones
+ 1. migrate away from windows(?), more generally: lock down business laptops / phones
 
 ### Technology selection
 
