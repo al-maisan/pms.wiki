@@ -64,6 +64,8 @@
 #### Requirements
  1. what needs to be secure to what degree?
  1. compliance environment (regulatory and industry)
+ 1. potential partners:
+    1. [Crypto Storage AG](https://www.cryptofinance.ch/services/crypto-storage/)
 
 #### The nitty-gritty
 
