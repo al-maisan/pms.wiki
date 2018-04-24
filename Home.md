@@ -66,6 +66,7 @@
  1. compliance environment (regulatory and industry)
  1. potential partners:
     1. [Crypto Storage AG](https://www.cryptofinance.ch/services/crypto-storage/)
+    1. [DSwiss AG](https://www.dswiss.com/en/)
 
 #### The nitty-gritty
 
